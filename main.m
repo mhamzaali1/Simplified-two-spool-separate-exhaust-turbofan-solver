@@ -39,7 +39,7 @@ p.etaLPS          = 0.97;    % Low-pressure shaft
 % Combustion, cooling, and gas properties
 p.T04            = 1550;     % Burner exit stagnation temperature (K)
 p.QR             = 43e6;     % Fuel heating value (J/kg)
-p.b              = [0.05, 0];        % Cooling bleed fraction
+p.b              = 0;        % Cooling bleed fraction
 p.R              = 287;      % Specific gas constant (J/(kg K))
 p.gammaC         = 1.4;      % Cold-gas heat capacity ratio
 p.gammaH         = 1.33;     % Hot-gas heat capacity ratio
